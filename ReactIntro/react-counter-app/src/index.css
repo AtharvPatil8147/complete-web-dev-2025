@@ -1,0 +1,14 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+BODY{
+  HEIGHT:100VH;
+  DISPLAY:FLEX;
+  JUSTIFY-CONTENT:CENTER;
+  ALIGN-ITEMS:CENTER;
+  BACKGROUND-COLOR: #f0f0f0;
+}

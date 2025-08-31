@@ -1,0 +1,19 @@
+import React from 'react'
+import { useNavigate } from 'react-router-dom'
+
+const About = () => {
+    const navigate = useNavigate();
+
+    function handleClick() {
+        navigate('/dashboard');
+    }
+  return (
+    <div>
+      About Page
+      <br />
+      <button onClick={handleClick}>Go to Dashboard</button>
+    </div>
+  )
+}
+
+export default About
